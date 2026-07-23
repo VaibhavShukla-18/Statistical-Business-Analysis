@@ -1,0 +1,100 @@
+============================================================
+STATISTICAL BUSINESS ANALYSIS
+Hypothesis Testing Results
+============================================================
+
+Project: Statistical Business Analysis
+Dataset: business_data.csv
+Significance Level (α): 0.05
+
+============================================================
+TEST 1: ONE-SAMPLE T-TEST
+============================================================
+
+Objective:
+Determine whether the average Total Sales differs significantly from the benchmark value of ₹100,000.
+
+Null Hypothesis (H₀):
+The average Total Sales is equal to ₹100,000.
+
+Alternative Hypothesis (H₁):
+The average Total Sales is different from ₹100,000.
+
+Results:
+Sample Mean : ₹123,650.48
+T-Statistic : 2.3612
+P-Value     : 0.0202
+
+Decision:
+Reject the Null Hypothesis (H₀)
+
+Conclusion:
+The average Total Sales is significantly different from ₹100,000.
+
+============================================================
+TEST 2: INDEPENDENT TWO-SAMPLE T-TEST
+============================================================
+
+Objective:
+Compare the average Total Sales between the East and West regions.
+
+Null Hypothesis (H₀):
+There is no significant difference in average Total Sales between the East and West regions.
+
+Alternative Hypothesis (H₁):
+There is a significant difference in average Total Sales between the East and West regions.
+
+Results:
+East Region Mean Sales : ₹132,612.58
+West Region Mean Sales : ₹81,689.31
+T-Statistic            : 2.0202
+P-Value                : 0.0496
+
+Decision:
+Reject the Null Hypothesis (H₀)
+
+Conclusion:
+There is a statistically significant difference in average sales between the East and West regions.
+
+============================================================
+TEST 3: ONE-WAY ANOVA
+============================================================
+
+Objective:
+Compare the average Total Sales across all four regions.
+
+Null Hypothesis (H₀):
+There is no significant difference in average Total Sales among the regions.
+
+Alternative Hypothesis (H₁):
+At least one region has a significantly different average Total Sales.
+
+Results:
+F-Statistic : 2.1644
+P-Value     : 0.0972
+
+Decision:
+Fail to Reject the Null Hypothesis (H₀)
+
+Conclusion:
+There is no statistically significant difference in average Total Sales among the four regions.
+
+============================================================
+SUMMARY
+============================================================
+
+Tests Performed : 3
+
+Significant Results:
+✓ One-Sample T-Test
+✓ Independent Two-Sample T-Test
+
+Non-Significant Result:
+✓ One-Way ANOVA
+
+Overall Summary:
+The statistical analysis indicates that Total Sales differ significantly from the benchmark value of ₹100,000 and that the East and West regions exhibit significantly different average sales. However, when comparing all four regions together, no statistically significant difference was observed.
+
+============================================================
+End of Report
+============================================================
